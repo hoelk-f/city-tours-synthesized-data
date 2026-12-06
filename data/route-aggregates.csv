@@ -1,0 +1,23 @@
+route_id,route_key,route_name,activity_type,activity_count,contributor_count,mean_distance_km,walking_activity_count,mean_walking_minutes,mean_walking_pace_min_per_km,mean_estimated_steps,cycling_activity_count,mean_cycling_minutes,mean_cycling_speed_kmh
+4c168b49-fb35-45c2-ab74-ea3f0bf41fee,9b3783426d64250760d9f3c8a19e027546a082fb003693c704b0f6b34c6ea083,Bergbahntrasse,cycling,12,7,5.6,,,,,12,20.4,16.5
+9f695a44-f6a2-40b6-b994-2c5cd6f14e8f,c114ed458b47ea24502e6d6dda3dd65b2d340d9e8c9cf355be1cdc286e6384b8,Beyenburger Stausee Rundweg A2,walking,20,9,5,20,73.5,14.8,6600,,,
+ba3d9b08-c969-4e2b-887a-e4e722c8a4c0,0d5ca85bdffd440d45f813c24d7758a7298bd3dcdcb281e88a4412ca05943e91,Ehrenberg – A2 in Langerfeld,walking,21,10,5.8,21,86,14.9,7700,,,
+b4d83976-b6d8-4afc-a3c6-18ef6bbe7d43,6ab9cdaf831bfb05e49d3e25f5a76c3455c640a06a85c829ab4e4959a0a31339,Eulenkopfweg – Runde ab In der Beek,walking,13,7,9.3,13,129.6,13.9,12400,,,
+6bf61cd9-82c0-4855-b3fa-0d6410917312,6ade4f35a957b8ca708608158af071501755d312a567806c1c1fbe3d2ca3956a,Eulenkopfweg – Runde bei Schöller,walking,6,4,12.1,6,171.7,14.2,16100,,,
+b4b879c3-11ac-4e09-adc1-d72e0b064bda,0d92a527f2ae256d8f37f7acc4e0d4cbcdb392bbc2e059296e384b3113b7ac47,Kaisereiche – A1 in Küllenhahn,walking,37,9,3.6,37,53.9,14.8,4900,,,
+b8a6901a-bde6-4d3a-8f80-a96aeddef034,de489a87e68b78ffb11a54fca300155b3b02de1c23aeeb73c1dbf02aa095d061,Marscheider Wald – A1 am Jägerhaus,walking,16,6,2.7,16,39.1,14.5,3600,,,
+9dab3d37-e648-4832-8622-fc41a990e911,72122e4fd8f932377b0573732e61a6c646a4ab2430d1e57deedc574f01637768,Nordbahntrasse – Bahnhof Loh bis Bahnhof Wichlinghausen,cycling,23,5,3.7,,,,,23,15.2,14.6
+7d9e61a8-7711-49ae-81a2-0351779ac482,f81f4fe4e3af2189ffdcedc20b91336e30819ed6b1aa7cac44ad06c1bba4a1bf,Nordbahntrasse – Bahnhof Mirke bis Bahnhof Loh,cycling,28,6,2.2,,,,,28,9.3,13.9
+8ec5543d-1ef9-47d2-8b28-b5f90f7257a1,83dcc036a05ae73d0b6f66c0c0de5499af811cf658660da70a87261b0848f38a,R1,cycling,12,4,22.2,,,,,12,77.9,17.1
+dbd18387-ad44-4765-8853-1b1b5b4b3b56,fd5c188dcf9212db475b108a930e8ea210bd2e0e6383c7436e003df9829a1b18,R2-Etappe – Barmen bis Oberbarmen,cycling,9,7,14,,,,,9,53.3,15.8
+d1e96b0e-0153-4dde-86c7-4c0a6506dc63,07d7c948500d4ceee1417402e41ef1a154d30216791ea80b14872f8baba07e29,R3,cycling,12,6,15.3,,,,,12,55,16.7
+ed07750d-a4c1-4cee-bb63-5d11f38e3364,e9a573b53d35245546765dae34323d50bbcbe30eb5ad8d48c8ef616d7479dc9b,R3/R4-Runde – Elberfeld und Cronenberg,cycling,4,3,26.5,,,,,4,95,16.7
+9ef29fa1-e985-47df-ba65-17bf353cdf5c,8c401dfd32e6599a9c350a97772aa77085d9f49ea63258c10066165a787caf23,R4,cycling,8,4,11.1,,,,,8,36.9,18.1
+917f756b-351a-45b3-9f3b-1ec269809118,18d43c5541e4f19ec3a498448cca6c8403af1684e3dd220be1c91a87b67bfb54,R4a,cycling,4,4,24.8,,,,,4,86.3,17.2
+41d723c9-83ca-4c52-902a-e662fbed9f7b,6c9b42e8c5e85f849fc887fde50940919df8f649a92ca026e476ca62c876cf67,R5a,cycling,2,2,14.8,,,,,2,52.5,16.9
+58012421-dfe7-4085-a79a-62bd4d7d835a,96cf3ec9a4e11ef1b3999f9d769dd9e1e62c71f97c79c426eb54a65dd217f014,Radschnellweg Nordbahntrasse,cycling,4,4,23.3,,,,,4,83.8,16.7
+e74cf46a-d815-50eb-86ea-2f15dda981e4,8b59e6723755fa5b34bcb68d58c4e68e878a351183100ffe3f0fc4b0e05513a6,Rundweg A2 Ronsdorfer Talsperre,walking,26,9,6.9,26,95.6,13.9,9200,,,
+7068cb15-0428-4f6e-99f1-67067f31702e,32d70d673218426a615979be3ab8e55c1d29600035645ca092bf86182fcfcc7f,Sambatrasse,cycling,37,10,8.5,,,,,37,31.8,16
+d2bf071f-a280-41eb-bba5-97770b6ffc65,6d58762062a2e81a52633a4a8be58c92f1c69d3e7a0c4b61507068bc2f3e3dfc,Schwarzbachtrasse,cycling,12,7,1.9,,,,,12,8.8,12.7
+b8f6fee2-dc6a-4e00-86cb-46abaa2b669f,6ecf25688c1bad366740597398aeec8137974ff9a94eaae560410424926521a9,Veloroute1,cycling,30,12,10.2,,,,,30,36.8,16.7
+886bc9ec-d8a5-420d-88ba-60a10661c6be,11f97495fe1ac6dab09eeb1f2a27723e054658736a9793dba58aae179c102a2a,Wuppertaler Kleingartenweg 5,walking,8,6,8.6,8,116.3,13.5,11500,,,
